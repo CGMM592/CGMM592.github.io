@@ -17,6 +17,12 @@ section{background:#fff;border:1px solid #fed7aa;border-radius:16px;padding:20px
 footer{color:#666;font-size:.95rem}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7273516948518235" crossorigin="anonymous"></script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="귤귤 농장 — 방치형 미니게임">
+<meta property="og:description" content="귤을 눌러 수확하고 시설을 사면 가만히 있어도 귤이 쌓이는 무료 방치형 미니게임">
+<meta property="og:url" content="https://cgmm592.github.io/">
+<meta property="og:image" content="https://cgmm592.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header>
@@ -32,6 +38,15 @@ footer{color:#666;font-size:.95rem}
 <h1>귤귤 농장</h1>
 <p>귤을 눌러 수확하고, 시설을 사면 가만히 있어도 귤이 쌓이는 방치형 미니게임입니다. 설치 없이 브라우저에서 바로 플레이할 수 있어요.</p>
 <p><a class="play" href="/gyulgyul-farm/">지금 플레이하기</a></p>
+<p><button id="shareBtn" type="button" style="background:#fff;color:#b45309;border:2px solid #f97316;padding:12px 24px;border-radius:999px;font-weight:700;font-size:1rem;cursor:pointer">친구에게 공유하기</button></p>
+<script>
+document.getElementById('shareBtn').addEventListener('click', async () => {
+  const data = {title:'귤귤 농장 — 방치형 미니게임', text:'귤을 눌러 수확하고 가만히 있어도 귤이 쌓이는 방치형 미니게임', url:'https://cgmm592.github.io/gyulgyul-farm/'};
+  if (navigator.share) { try { await navigator.share(data); } catch(e) {} }
+  else { await navigator.clipboard.writeText(data.url); alert('게임 링크가 복사됐어요!'); }
+});
+</script>
+
 </div>
 </header>
 <main>
